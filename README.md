@@ -85,28 +85,42 @@ python -m venv .venv
 ```
 # Activate virtual environment
 # Windows
-```.venv\Scripts\activate```
+```
+.venv\Scripts\activate
+```
 # macOS/Linux
-```bash
+```
 source .venv/bin/activate
-
+```
 # Install Pydantic
-```pip install pydantic```
+```
+pip install pydantic
+```
 
 ## **Usage**
 
 Run any example script directly:
 
 
-```python 1_basics.py```
+```
+python 1_basics.py
+```
 
-```python 2_field_validator.py```
+```
+python 2_field_validator.py
+```
 
-```python 3_model_validator.py```
+```
+python 3_model_validator.py
+```
 
-```python 4_computed_fields.py```
+```
+python 4_computed_fields.py
+```
 
-```python 5_nested_models.py``` 
+```
+python 5_nested_models.py
+``` 
 
 
 ---
