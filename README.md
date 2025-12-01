@@ -1,4 +1,3 @@
-
 # Pydantic Tutorial
 
 This repository contains examples and tutorials demonstrating the features of **Pydantic**, a data validation and settings management library for Python. Each script shows a different Pydantic feature, from basic models to validators, computed fields, and nested models.
