@@ -84,7 +84,8 @@ This repository contains examples and tutorials demonstrating the features of **
 # Windows
 ```.venv\Scripts\activate```
 # macOS/Linux
-```source .venv/bin/activate```
+```bash
+source .venv/bin/activate
 
 # Install Pydantic
 ```pip install pydantic```
