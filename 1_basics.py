@@ -1,8 +1,8 @@
 from pydantic import BaseModel, EmailStr, Field
 from typing import List, Dict, Optional
-from typing_extensions import Annotated  # Only if using Annotated in older Python (<3.9)
+from typing_extensions import Annotated  
 
-
+# create a class of Group that inherits from Pydantic BaseModel
 class Group(BaseModel):
     name: str
     email: EmailStr
