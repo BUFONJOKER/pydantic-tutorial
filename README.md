@@ -79,7 +79,10 @@ This repository contains examples and tutorials demonstrating the features of **
 
 
 # Create virtual environment (optional)
-```python -m venv .venv```
+```
+python -m venv .venv
+
+```
 # Activate virtual environment
 # Windows
 ```.venv\Scripts\activate```
